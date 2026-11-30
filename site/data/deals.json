@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T21:48:36+00:00",
+ "mis_a_jour": "2026-11-30T03:29:54+00:00",
  "categories": [
   "High-tech",
   "Maison & bricolage",
@@ -7,6 +7,606 @@
   "Voyages & loisirs"
  ],
  "offres": [
+  {
+   "id": "cb24052d53a2",
+   "titre": "A Lost Man sur PC devient Free-to-play (Dématérialisé - Steam)",
+   "prix": null,
+   "marchand": "Steam",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Dd5tK/3474942_1/re/150x150/qt/55/3474942_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/a-lost-man-sur-pc-devient-free-to-play-dematerialise-steam-3474942",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T02:59:28+00:00",
+   "populaire": false
+  },
+  {
+   "id": "4da94f8115f9",
+   "titre": "Uncharted: The Nathan Drake Collection sur PS4 (dématérialisé)",
+   "prix": 5.99,
+   "marchand": "PlayStation Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/OE3EW/3474939_1/re/150x150/qt/55/3474939_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/uncharted-the-nathan-drake-collection-sur-ps4-dematerialise-3474939",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T02:21:10+00:00",
+   "populaire": false
+  },
+  {
+   "id": "7de1ec3abf5f",
+   "titre": "Hogwarts Legacy : L'Héritage de Poudlard : Édition Deluxe digitale sur PS4 et PS5 (Dématérialisé)",
+   "prix": 8.49,
+   "marchand": "PlayStation Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Lq1XF/3474936_1/re/150x150/qt/55/3474936_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/hogwarts-legacy-lheritage-de-poudlard-edition-deluxe-digitale-sur-ps4-et-ps5-dematerialise-3474936",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T02:18:11+00:00",
+   "populaire": false
+  },
+  {
+   "id": "241b1a858e44",
+   "titre": "Tomb Raider Definitive Survivor Trilogy: Tomb Raider DE + Rise 20 Year Celebration + Shadow DE sur PS4 (Dématérialisé)",
+   "prix": 4.99,
+   "marchand": "PlayStation Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/ekjgA/3474935_1/re/150x150/qt/55/3474935_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/tomb-raider-definitive-survivor-trilogy-tomb-raider-de-rise-20-year-celebration-shadow-de-sur-ps4-dematerialise-3474935",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T02:16:17+00:00",
+   "populaire": false
+  },
+  {
+   "id": "c54101707784",
+   "titre": "Lot de 3 paires de chaussettes mi-mollet Adidas Sportswear rembourrées - Blanc (KR7118)",
+   "prix": 7.8,
+   "marchand": "Adidas",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Fswjf/3474933_1/re/150x150/qt/55/3474933_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/lot-de-3-paires-de-chaussettes-mi-mollet-adidas-sportswear-rembourrees-blanc-kr7118-3474933",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-30T02:15:35+00:00",
+   "populaire": false
+  },
+  {
+   "id": "85831f1a4f8f",
+   "titre": "FINAL FANTASY VII REBIRTH sur PS5 (Dématérialisé)",
+   "prix": 8.99,
+   "marchand": "PlayStation Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Pl4KX/3474932_1/re/150x150/qt/55/3474932_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/final-fantasy-vii-rebirth-sur-ps5-dematerialise-3474932",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T02:13:57+00:00",
+   "populaire": false
+  },
+  {
+   "id": "39914cb22b29",
+   "titre": "The legend of Zelda : Link's awakening",
+   "prix": 39.99,
+   "marchand": "JoyBuy",
+   "image": "https://static-pepper.dealabs.com/threads/raw/RZzMR/3474929_1/re/150x150/qt/55/3474929_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/the-legend-of-zelda-links-awakening-3474929",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T01:58:13+00:00",
+   "populaire": false
+  },
+  {
+   "id": "b42f571b44af",
+   "titre": "casio Montre à quartz en acier Timeless - Argenté",
+   "prix": 27.9,
+   "marchand": "Showroomprivé",
+   "image": "https://static-pepper.dealabs.com/threads/raw/fltIh/3474928_1/re/150x150/qt/55/3474928_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/casio-montre-a-quartz-en-acier-timeless-argente-3474928",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-30T01:51:30+00:00",
+   "populaire": false
+  },
+  {
+   "id": "ebbcad1e4761",
+   "titre": ". '.",
+   "prix": null,
+   "marchand": null,
+   "image": "https://www.dealabs.com/assets/img/default-deal_ce491.svg",
+   "lien": "https://www.dealabs.com/bons-plans/calendrier-de-lavent-survival-24-outils-outdoor-edc-3474924",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-30T01:03:40+00:00",
+   "populaire": false
+  },
+  {
+   "id": "5c54cd8932c3",
+   "titre": "Sac à dos Adventurer Medium Singapour + 10% supplémentaires",
+   "prix": 48.06,
+   "marchand": "Cabaia",
+   "image": "https://static-pepper.dealabs.com/threads/raw/6DS7x/3474923_1/re/150x150/qt/55/3474923_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/sac-a-dos-adventurer-medium-singapour-10-supplementaires-3474923",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-30T00:55:14+00:00",
+   "populaire": false
+  },
+  {
+   "id": "398fff67609b",
+   "titre": "Blouson Cuir Casual Schott",
+   "prix": 262.5,
+   "marchand": "Sarenza",
+   "image": "https://static-pepper.dealabs.com/threads/raw/HOLJr/3474920_1/re/150x150/qt/55/3474920_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/blouson-cuir-casual-schott-3474920",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-30T00:49:42+00:00",
+   "populaire": false
+  },
+  {
+   "id": "06cd8d2f6459",
+   "titre": "Baskets basses Puma Mostro Og Prime Unisex - black",
+   "prix": 39.95,
+   "marchand": "Zalando",
+   "image": "https://static-pepper.dealabs.com/threads/raw/qzjTk/3474917_1/re/150x150/qt/55/3474917_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/puma-mostro-og-prime-unisex-baskets-basses-black-3474917",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-30T00:42:12+00:00",
+   "populaire": false
+  },
+  {
+   "id": "4350ec5134ef",
+   "titre": "Baskets basses Nike Sportswear Air Force 1 07 - black du 35.5 au 44.5 (sauf 42 et 43)",
+   "prix": 57.56,
+   "marchand": "Zalando",
+   "image": "https://static-pepper.dealabs.com/threads/raw/pZ8b3/3474915_1/re/150x150/qt/55/3474915_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/nike-sportswear-air-force-1-07-baskets-basses-black-du-355-au-445-sauf-42-et-43-3474915",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-30T00:27:14+00:00",
+   "populaire": false
+  },
+  {
+   "id": "3c0783c45ad5",
+   "titre": "Processeur AMD Ryzen 7 9700X - Socket AM5, 8 cœurs, jusqu'à 5.5 GHz, TDP 65W",
+   "prix": 183.98,
+   "marchand": "AliExpress",
+   "image": "https://static-pepper.dealabs.com/threads/raw/jbRcQ/3474914_1/re/150x150/qt/55/3474914_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9700x-3474914",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T00:24:35+00:00",
+   "populaire": false
+  },
+  {
+   "id": "44e3206e8841",
+   "titre": "Chaussures Nike Air Force 1'07 - Baskets Basses, Blanc, Tailles du 38,5 au 49,5",
+   "prix": 67.16,
+   "marchand": "Zalando",
+   "image": "https://static-pepper.dealabs.com/threads/raw/OkgxW/3474913_1/re/150x150/qt/55/3474913_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/air-force-1-07-baskets-basses-white-3474913",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-30T00:18:40+00:00",
+   "populaire": false
+  },
+  {
+   "id": "8c1f7e39f3f4",
+   "titre": "Processeur AMD Ryzen 7 7800X3D",
+   "prix": 220.49,
+   "marchand": "AliExpress",
+   "image": "https://static-pepper.dealabs.com/threads/raw/JK1jk/3474912_1/re/150x150/qt/55/3474912_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/amd-ryzen-7-7800x3d-3474912",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T00:15:42+00:00",
+   "populaire": false
+  },
+  {
+   "id": "1ec8f246fbe6",
+   "titre": "[Lidl+] Set de tournevis de précision sans fil 4 V Parkside PPEPS 3 Al - Avec boîte de charge et de rangement (via coupon)",
+   "prix": 15.99,
+   "marchand": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/AzVt4/3474910_1/re/150x150/qt/55/3474910_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/lidl-set-de-tournevis-de-precision-sans-fil-4-v-parkside-ppeps-3-al-avec-boite-de-charge-et-de-rangement-via-coupon-3474910",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-30T00:06:55+00:00",
+   "populaire": false
+  },
+  {
+   "id": "7559fc269ef8",
+   "titre": "Processeur AMD Ryzen 7 9800X3D - Socket AM5, 8 cœurs Zen 5, 5.2 GHz, 120W TDP",
+   "prix": 308.85,
+   "marchand": "AliExpress",
+   "image": "https://static-pepper.dealabs.com/threads/raw/YvSKK/3474909_1/re/150x150/qt/55/3474909_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/amd-ryzen-7-9800x3d-3474909",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-30T00:06:07+00:00",
+   "populaire": false
+  },
+  {
+   "id": "25b87e2ab2ed",
+   "titre": "[Lidl+] Set de cliquet & clés à douille rotatives Parkside Performance PRSS 10 A1 (via coupon)",
+   "prix": 15.19,
+   "marchand": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/CEBnC/3474908_1/re/150x150/qt/55/3474908_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/lidl-set-de-cliquet-cles-a-douille-rotatives-parkside-performance-prss-10-a1-via-coupon-3474908",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-30T00:02:26+00:00",
+   "populaire": false
+  },
+  {
+   "id": "fccc307a71b9",
+   "titre": "Casque de soudage automatique Parkside Performance PSHP 1 A1",
+   "prix": 29.99,
+   "marchand": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/qff8d/3474905_1/re/150x150/qt/55/3474905_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/lidl-masque-de-soudure-vision-xxl-3474905",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-29T23:51:03+00:00",
+   "populaire": false
+  },
+  {
+   "id": "2e7bb611bc0b",
+   "titre": "Manette Bluetooth Verticale GameSir Pocket Taco pour Smartphones (vendeur tiers)",
+   "prix": 33.99,
+   "marchand": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/7xQQP/3474902_1/re/150x150/qt/55/3474902_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/gamesir-pocket-taco-manette-bluetooth-verticale-pour-android-smartphones-3474902",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T23:46:23+00:00",
+   "populaire": false
+  },
+  {
+   "id": "7acbf95f016d",
+   "titre": "T-Shirt Manches Courtes, Vans Classic Boys",
+   "prix": 10.0,
+   "marchand": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/dwk2y/3474898_1/re/150x150/qt/55/3474898_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/vans-classic-boys-t-shirt-manches-courtes-garcon-3474898",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T23:38:51+00:00",
+   "populaire": false
+  },
+  {
+   "id": "8aa0cf13086a",
+   "titre": "Pantalon de Travail Homme Stretch Parkside Performance - Renforts Cordura Genoux, Déperlant, Zip YKK, Poches Outils, T 40 à 50",
+   "prix": 14.99,
+   "marchand": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/axsg2/3474889_1/re/150x150/qt/55/3474889_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/pantalon-de-travail-homme-stretch-parkside-performance-renforts-cordura-genoux-deperlant-zip-ykk-poches-outils-t40-a-50-3474889",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-29T23:33:57+00:00",
+   "populaire": false
+  },
+  {
+   "id": "a601e8d695da",
+   "titre": "Figurine Amiibo N°10 Smash Pikachu",
+   "prix": 11.99,
+   "marchand": "Micromania Zing",
+   "image": "https://static-pepper.dealabs.com/threads/raw/AUi8i/3474895_1/re/150x150/qt/55/3474895_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/figurine-amiibo-n10-smash-pikachu-3474895",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T23:32:25+00:00",
+   "populaire": false
+  },
+  {
+   "id": "979dc7cc61da",
+   "titre": "PC portable 15\" Medion MD600079 Intel Core Ultra 5 228V 32 Go RAM DDR5 SSD 512 Go (via retrait en magasin)",
+   "prix": 849.99,
+   "marchand": "Boulanger",
+   "image": "https://static-pepper.dealabs.com/threads/raw/0X9zl/3474893_1/re/150x150/qt/55/3474893_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/ordinateur-portable-medion-md600079-15-intel-core-ultra-5-228v-32-go-ram-ddr5-ssd-512-go-3474893",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T23:30:58+00:00",
+   "populaire": false
+  },
+  {
+   "id": "e81383ae3c8d",
+   "titre": "The Karate Kid sur PS5",
+   "prix": 12.9,
+   "marchand": "E.Leclerc",
+   "image": "https://static-pepper.dealabs.com/threads/raw/bXEg8/3474888_1/re/150x150/qt/55/3474888_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/jeu-ps5-the-karate-kid-3474888",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T23:25:05+00:00",
+   "populaire": false
+  },
+  {
+   "id": "028c4dc6c0e7",
+   "titre": "Pack Marteau Perforateur Sans Fil Brushless Parkside Performance 12V PBHA 12 B1 (1.1J, SDS-Plus) + Batterie 2.5Ah + Chargeur 6A",
+   "prix": 38.99,
+   "marchand": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/PX350/3474886_1/re/150x150/qt/55/3474886_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/pack-marteau-perforateur-sans-fil-brushless-parkside-performance-12v-pbha-12-b1-11j-sds-plus-batterie-25ah-chargeur-6a-3474886",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-29T23:23:45+00:00",
+   "populaire": false
+  },
+  {
+   "id": "6b015ddf38cc",
+   "titre": "Baskets Vans Vero LS femme - taille 38",
+   "prix": 22.35,
+   "marchand": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/R98eL/3474884_1/re/150x150/qt/55/3474884_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/vans-baskets-vero-ls-3474884",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T23:21:15+00:00",
+   "populaire": false
+  },
+  {
+   "id": "05e2cd567408",
+   "titre": "Pack Perceuse-Visseuse à Percussion Sans Fil Brushless Parkside Performance 12V PSBSAP 12 A1 (45Nm) + Batterie 2.5Ah + Chargeur 6A",
+   "prix": 33.99,
+   "marchand": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/58y5h/3474883_1/re/150x150/qt/55/3474883_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/pack-perceuse-visseuse-a-percussion-sans-fil-brushless-parkside-performance-12v-psbsap-12-a1-45nm-batterie-25ah-chargeur-6a-3474883",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-29T23:20:57+00:00",
+   "populaire": false
+  },
+  {
+   "id": "e7ecb0eca8fe",
+   "titre": "[Unidays] Lot de 3 paires de Chaussettes adidas mi-montantes - 3 coloris, du 37 au 48",
+   "prix": 5.52,
+   "marchand": "Adidas",
+   "image": "https://static-pepper.dealabs.com/threads/raw/dXk1E/3474882_1/re/150x150/qt/55/3474882_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/unidays-chaussettes-adidas-mi-montantes-3-paires-3-coloris-du-37-au-48-3474882",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T23:18:51+00:00",
+   "populaire": false
+  },
+  {
+   "id": "caad3f0d2036",
+   "titre": "Pack Perforateur-Burineur Sans Fil Brushless Parkside Performance PPAKH 20-Li A1 (1.9J, SDS-Plus) + Batterie Smart 4Ah + Chargeur",
+   "prix": 68.99,
+   "marchand": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/l3cli/3474881_1/re/150x150/qt/55/3474881_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/pack-perforateur-burineur-sans-fil-brushless-parkside-performance-ppakh-20-li-a1-19j-sds-plus-batterie-smart-4ah-chargeur-3474881",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-29T23:18:28+00:00",
+   "populaire": false
+  },
+  {
+   "id": "bf3ee2e564f8",
+   "titre": "SSD interne Samsung 9100 PRO - 2 To, PCIe 5.0 x4, NVMe 2.0, M.2 2280",
+   "prix": 356.98,
+   "marchand": "Amazon.es",
+   "image": "https://static-pepper.dealabs.com/threads/raw/FrcoG/3474880_1/re/150x150/qt/55/3474880_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/samsung-9100-pro-internal-ssd-2-tb-pcie-50-x4-nvme-20-m2-2280-3474880",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T23:16:50+00:00",
+   "populaire": false
+  },
+  {
+   "id": "7d728f8d3ca0",
+   "titre": "Compresseur Compact Xiaomi Mijia Compact Portable Electric Air Compressor - 240gr, 0,2 – 10,3 bars, 60 × 38 × 93 mm",
+   "prix": 29.5,
+   "marchand": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/JKhzG/3474879_1/re/150x150/qt/55/3474879_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/compresseur-compact-xiaomi-mijia-compact-portable-electric-air-compressor-240gr-02-103-bars-60-38-93-mm-3474879",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T23:16:15+00:00",
+   "populaire": false
+  },
+  {
+   "id": "96db9c8c13b4",
+   "titre": "Guitare PRS SE Ed Sheeran Cosmic Splash (edition limitée)",
+   "prix": 1399.0,
+   "marchand": "Thomann",
+   "image": "https://static-pepper.dealabs.com/threads/raw/dcmhn/3474878_1/re/150x150/qt/55/3474878_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/prs-se-ed-sheeran-cosmic-splash-edition-limitee-a-1000-exemplaires-monde-3474878",
+   "source": "Dealabs",
+   "categorie": "Voyages & loisirs",
+   "date": "2026-11-29T23:15:02+00:00",
+   "populaire": false
+  },
+  {
+   "id": "48d0e9372098",
+   "titre": "Pack TV 55\" LG OLED C6 + barre de son JBL Cinema SB510MK2",
+   "prix": 1080.91,
+   "marchand": "LDLC",
+   "image": "https://static-pepper.dealabs.com/threads/raw/HNzvv/3474874_1/re/150x150/qt/55/3474874_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/pack-tv-55-lg-oled-c6-barre-de-son-jbl-cinema-sb510mk2-3474874",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T23:10:58+00:00",
+   "populaire": false
+  },
+  {
+   "id": "94e5eb705077",
+   "titre": "20% de réductions dès 60€ d'achat",
+   "prix": 60.0,
+   "marchand": "Zalando",
+   "image": "https://static-pepper.dealabs.com/merchants/raw/avatar/55_3/re/352x352/qt/60/55_3.jpg",
+   "lien": "https://www.dealabs.com/codes-promo/20-sur-zalando-3474870",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T23:06:53+00:00",
+   "populaire": true
+  },
+  {
+   "id": "420fc52f2b41",
+   "titre": "[Lidl+] Perforateur-burineur sans fil 20V Brushless Parkside PKHAP 2034-Li B1 - 3J, SDS+, Forêts, Mallette (Modèle nu)- Via Coupon",
+   "prix": 35.99,
+   "marchand": "Lidl",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Dw3QO/3474425_1/re/150x150/qt/55/3474425_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/lidl-perforateur-burineur-sans-fil-20v-brushless-parkside-pkhap-2034-li-b1-3j-sds-forets-mallette-modele-nu-via-code-3474425",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-29T23:02:00+00:00",
+   "populaire": false
+  },
+  {
+   "id": "17f1065a2e9e",
+   "titre": "Smartphone 6,9\" Apple iPhone 18 Pro Max - RAM 12 Go, 256 Go",
+   "prix": 1325.99,
+   "marchand": "Groupon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/e70f1/3474866_1/re/150x150/qt/55/3474866_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/apple-iphone-18-pro-3474866",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T22:51:34+00:00",
+   "populaire": false
+  },
+  {
+   "id": "efd52cc7061a",
+   "titre": "[Membres] 5% de remise supplémentaire",
+   "prix": null,
+   "marchand": "Snipes",
+   "image": "https://static-pepper.dealabs.com/merchants/raw/avatar/1973_2/re/352x352/qt/60/1973_2.jpg",
+   "lien": "https://www.dealabs.com/codes-promo/5-supplementaires-sur-snipes-3474864",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T22:33:29+00:00",
+   "populaire": false
+  },
+  {
+   "id": "68bcd2641278",
+   "titre": "Montre Automatique Mido Multifort TV Chronographe - Calibre 60, 42 mm, Verre Saphir, Nivachron, 60 h, 10 bar",
+   "prix": 1867.5,
+   "marchand": "Daniel Gerard",
+   "image": "https://static-pepper.dealabs.com/threads/raw/oOsdU/3474863_1/re/150x150/qt/55/3474863_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/montre-automatique-mido-multifort-tv-chronographe-calibre-60-42-mm-verre-saphir-nivachron-60-h-10-bar-3474863",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T22:33:08+00:00",
+   "populaire": false
+  },
+  {
+   "id": "ca31f1fb198b",
+   "titre": "Montre Citizen NJ0159-86Z - Acier inoxydable argent, Verre saphir, 40 mm (vendeur tiers)",
+   "prix": 171.99,
+   "marchand": "Cdiscount",
+   "image": "https://static-pepper.dealabs.com/threads/raw/9qCRu/3474862_1/re/150x150/qt/55/3474862_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/montre-citizen-nj0159-86z-acier-inoxydable-argent-verre-saphir-40-mm-3474862",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T22:28:40+00:00",
+   "populaire": false
+  },
+  {
+   "id": "6f7b1ea89110",
+   "titre": "Reconditionné : Aspirateur anti-acariens Jigoo J200 - 13 000 Pa, Lampe UV, Air chaud à 60°C, Écran LED",
+   "prix": 29.0,
+   "marchand": "Geekbuying",
+   "image": "https://static-pepper.dealabs.com/threads/raw/dytOe/3474861_1/re/150x150/qt/55/3474861_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/reconditionne-aspirateur-anti-acariens-jigoo-j200-13-000-pa-lampe-uv-air-chaud-a-60c-ecran-led-3474861",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-29T22:21:28+00:00",
+   "populaire": false
+  },
+  {
+   "id": "fbeebf2f7f3c",
+   "titre": "Montre Citizen Tsuyosa 60 NK0024-54X",
+   "prix": 299.25,
+   "marchand": "Franç'Or",
+   "image": "https://static-pepper.dealabs.com/threads/raw/ggNTM/3474858_1/re/150x150/qt/55/3474858_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/montre-citizen-tsuyosa-60-nk0024-54x-3474858",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T22:19:16+00:00",
+   "populaire": false
+  },
+  {
+   "id": "8992a6777322",
+   "titre": "Lot de deux t-shirts manches courtes enfants Quiksilver - Tailles 10 à 16 ans",
+   "prix": 5.99,
+   "marchand": "Private Sport Shop",
+   "image": "https://static-pepper.dealabs.com/threads/raw/dl1rb/3474856_1/re/150x150/qt/55/3474856_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/lot-de-deux-t-shirts-manches-courtes-enfants-quiksilver-tailles-10-a-16-ans-3474856",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T22:16:38+00:00",
+   "populaire": false
+  },
+  {
+   "id": "7d46cbf871b3",
+   "titre": "Calendrier De L'avent - Fortnite, Figurines Pop",
+   "prix": 19.99,
+   "marchand": "Micromania Zing",
+   "image": "https://static-pepper.dealabs.com/threads/raw/PsCQL/3474855_1/re/150x150/qt/55/3474855_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/calendrier-de-lavent-fortnite-figurines-pop-3474855",
+   "source": "Dealabs",
+   "categorie": "Maison & bricolage",
+   "date": "2026-11-29T22:06:54+00:00",
+   "populaire": false
+  },
+  {
+   "id": "04449266d891",
+   "titre": "Bye Sweet Carole sur PS5",
+   "prix": 19.99,
+   "marchand": "Amazon",
+   "image": "https://static-pepper.dealabs.com/threads/raw/MR6bZ/3474852_1/re/150x150/qt/55/3474852_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/bye-sweet-carole-sur-ps5-3474852",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T22:04:56+00:00",
+   "populaire": false
+  },
+  {
+   "id": "65cd0946ad2c",
+   "titre": "Coffret Blu-ray Dragon Ball Partie 1 - Edition Collector",
+   "prix": 29.95,
+   "marchand": "Anime-Store",
+   "image": "https://static-pepper.dealabs.com/threads/raw/4o0dw/3474851_1/re/150x150/qt/55/3474851_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/coffret-dragon-ball-n1-blu-ray-episodes-1-a-68-3474851",
+   "source": "Dealabs",
+   "categorie": "Voyages & loisirs",
+   "date": "2026-11-29T22:03:25+00:00",
+   "populaire": false
+  },
+  {
+   "id": "df9e03ff1e34",
+   "titre": "Sonnette connecté sans fil Visio phone Ezviz Pro2k",
+   "prix": 59.99,
+   "marchand": "Boulanger",
+   "image": "https://static-pepper.dealabs.com/threads/raw/SIzKQ/3474850_1/re/150x150/qt/55/3474850_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/visio-phone-ezviz-pro2k-sonnette-connecte-sans-fil-3474850",
+   "source": "Dealabs",
+   "categorie": "High-tech",
+   "date": "2026-11-29T21:59:20+00:00",
+   "populaire": false
+  },
+  {
+   "id": "0f3af74cb813",
+   "titre": "20% de réductions dès 50€ d'achat, 30% dès 100€, 40% dès 150€ - Nike Claye Souilly Shopping Promenade (77)",
+   "prix": 50.0,
+   "marchand": "Nike",
+   "image": "https://static-pepper.dealabs.com/threads/raw/Mp18B/3474845_1/re/150x150/qt/55/3474845_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/nike-claye-souilly-shopping-promenade-3474845",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T21:53:31+00:00",
+   "populaire": false
+  },
+  {
+   "id": "a9920aa376a0",
+   "titre": "Montre Automatique Seiko Prospex Alpinist (SPB503J1) - 39,5 mm, Calibre 6R55, Saphir, 72 h, 200 m",
+   "prix": 831.6,
+   "marchand": "Daniel Gerard",
+   "image": "https://static-pepper.dealabs.com/threads/raw/T3YP9/3474846_1/re/150x150/qt/55/3474846_1.jpg",
+   "lien": "https://www.dealabs.com/bons-plans/montre-automatique-seiko-prospex-alpinist-spb503j1-395-mm-calibre-6r55-saphir-72-h-200-m-3474846",
+   "source": "Dealabs",
+   "categorie": "Mode & beauté",
+   "date": "2026-11-29T21:51:48+00:00",
+   "populaire": false
+  },
   {
    "id": "9283a3e85198",
    "titre": "Veste de course Pro Run CamelBak Apex",
@@ -29,7 +629,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T21:34:04+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "3feffbf4bd28",
@@ -257,7 +857,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T20:38:57+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "3c16918dc70e",
@@ -393,7 +993,7 @@
   },
   {
    "id": "9ca2c9fc8517",
-   "titre": "Aspirateur laveur Dreame H12 Pro FlexReach",
+   "titre": "Aspirateur Laveur Dreame H12 Pro Flexlite - À plat 180°, Lavage brosse 90°C / Séchage, 18 000 Pa",
    "prix": 159.0,
    "marchand": "Electro Dépôt",
    "image": "https://static-pepper.dealabs.com/threads/raw/i8UwF/3474780_1/re/150x150/qt/55/3474780_1.jpg",
@@ -401,7 +1001,7 @@
    "source": "Dealabs",
    "categorie": "Maison & bricolage",
    "date": "2026-11-29T19:59:01+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "ebaa8022f0bf",
@@ -437,7 +1037,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T19:46:03+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "ef395ee74b8f",
@@ -473,7 +1073,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T19:29:32+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "cc8a4858d5c4",
@@ -605,7 +1205,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T18:25:28+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "526ee20b5822",
@@ -665,7 +1265,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T18:05:04+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "cec0a521d186",
@@ -797,7 +1397,7 @@
    "source": "Dealabs",
    "categorie": "Mode & beauté",
    "date": "2026-11-29T17:20:26+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "df0c9e172da2",
@@ -869,7 +1469,7 @@
    "source": "Dealabs",
    "categorie": "Mode & beauté",
    "date": "2026-11-29T17:10:52+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "dcb428d38a72",
@@ -989,7 +1589,7 @@
    "source": "Dealabs",
    "categorie": "Maison & bricolage",
    "date": "2026-11-29T16:18:26+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "02c4bcad08e6",
@@ -1025,7 +1625,7 @@
    "source": "Dealabs",
    "categorie": "Voyages & loisirs",
    "date": "2026-11-29T16:14:07+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "432e742dfbb1",
@@ -1565,7 +2165,7 @@
    "source": "Dealabs",
    "categorie": "Mode & beauté",
    "date": "2026-11-29T13:10:33+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "72ca52b2c939",
@@ -2033,7 +2633,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T10:45:04+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "9e8fd507f2c1",
@@ -2249,7 +2849,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T09:49:10+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "bc3b1d8af90c",
@@ -2693,7 +3293,7 @@
    "source": "Dealabs",
    "categorie": "Maison & bricolage",
    "date": "2026-11-29T07:09:43+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "84e918bea189",
@@ -2909,7 +3509,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-29T00:13:51+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "fe2ee5657582",
@@ -2957,7 +3557,7 @@
    "source": "Dealabs",
    "categorie": "High-tech",
    "date": "2026-11-28T23:59:58+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "4da72ca108f5",
@@ -3305,7 +3905,7 @@
    "source": "Dealabs",
    "categorie": "Voyages & loisirs",
    "date": "2026-11-28T23:11:16+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "6eec4fb16cdb",
@@ -3773,7 +4373,7 @@
    "source": "Dealabs",
    "categorie": "Voyages & loisirs",
    "date": "2026-11-28T21:06:37+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "ad6069a0ace6",
@@ -3929,7 +4529,7 @@
    "source": "Dealabs",
    "categorie": "Mode & beauté",
    "date": "2026-11-28T20:11:18+00:00",
-   "populaire": true
+   "populaire": false
   },
   {
    "id": "ffc6b9cd6e50",
@@ -3941,7 +4541,7 @@
    "source": "Dealabs",
    "categorie": "Maison & bricolage",
    "date": "2026-11-28T20:09:14+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "f8c340c64fef",
@@ -4073,7 +4673,7 @@
    "source": "Dealabs",
    "categorie": "Mode & beauté",
    "date": "2026-11-28T19:26:55+00:00",
-   "populaire": false
+   "populaire": true
   },
   {
    "id": "12b4953bc5d8",
@@ -4205,606 +4805,6 @@
    "source": "Dealabs",
    "categorie": "Maison & bricolage",
    "date": "2026-11-28T18:30:50+00:00",
-   "populaire": false
-  },
-  {
-   "id": "2101b9800ef1",
-   "titre": "Doudoune Nike Sportswear All Day Play",
-   "prix": 63.99,
-   "marchand": "Nike",
-   "image": "https://static-pepper.dealabs.com/threads/raw/ghFwt/3473959_1/re/150x150/qt/55/3473959_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/nike-sportswear-all-day-play-3473959",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T18:24:33+00:00",
-   "populaire": false
-  },
-  {
-   "id": "018f944cc6b2",
-   "titre": "Aspirateur laveur sans fil Redkey W13SE - 23 000 Pa, autonomie jusqu’à 75 min, auto-nettoyage, Noir ou Blanc",
-   "prix": 99.0,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/rQ87p/3473958_1/re/150x150/qt/55/3473958_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/aspirateur-laveur-sans-fil-redkey-w13se-23-000-pa-autonomie-jusqua-75-min-auto-nettoyage-noir-ou-blanc-3473958",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T18:22:58+00:00",
-   "populaire": false
-  },
-  {
-   "id": "d28607382a6c",
-   "titre": "Abonnement Saisonnier NBA League Pass Premium (nba.com)",
-   "prix": 99.99,
-   "marchand": null,
-   "image": "https://static-pepper.dealabs.com/threads/raw/0bOJa/3473951_1/re/150x150/qt/55/3473951_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/nba-league-pass-prenium-saison-sans-publicite-3473951",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T18:11:38+00:00",
-   "populaire": false
-  },
-  {
-   "id": "a8d42470c6a5",
-   "titre": "TV 85\" TCL 85Q7D Pro SQD-Mini LED",
-   "prix": 1449.0,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/tFbe8/3473953_1/re/150x150/qt/55/3473953_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/tcl-85q7d-pro-85-sqd-mini-led-3473953",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T18:11:29+00:00",
-   "populaire": false
-  },
-  {
-   "id": "96f1b87275ab",
-   "titre": "Coffret Blu-Ray 4K UHD : Pirates Des Caraibes L'Intégrale - 5 Films",
-   "prix": 42.33,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/CBbaZ/3473949_1/re/150x150/qt/55/3473949_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/coffret-blu-ray-4k-pirates-des-caraibes-lintegrale-5-films-3473949",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T18:08:25+00:00",
-   "populaire": false
-  },
-  {
-   "id": "9bdeccfc76fc",
-   "titre": "Ecran PC 27\" MSI Pro MP275 2K 144Hz HP intégré",
-   "prix": 129.99,
-   "marchand": "Cdiscount",
-   "image": "https://static-pepper.dealabs.com/threads/raw/93Jhi/3473950_1/re/150x150/qt/55/3473950_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/ecran-27-msi-pro-mp275-2k-144hz-3473950",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T18:07:31+00:00",
-   "populaire": false
-  },
-  {
-   "id": "5d1c7dfb6ec4",
-   "titre": "Ecran 32\" QD OLED Alienware AW3225QF 4K - HDR, 240hz, Dolby Vision",
-   "prix": 738.4,
-   "marchand": "Dell",
-   "image": "https://static-pepper.dealabs.com/threads/raw/VRV94/3473947_1/re/150x150/qt/55/3473947_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/ecran-qd-oled-alienware-aw3225qf-4k-hdr-240hz-dolby-vision-3473947",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T18:05:26+00:00",
-   "populaire": false
-  },
-  {
-   "id": "605a0fd81f2b",
-   "titre": "Ecran PC 27\" AOC Q27G42XE - QHD, IPS, 180Hz, 1ms, HDR10",
-   "prix": 108.99,
-   "marchand": "Boulanger",
-   "image": "https://static-pepper.dealabs.com/threads/raw/NdsQS/3473946_1/re/150x150/qt/55/3473946_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/ecran-pc-27-aoc-q27g42xe-qhd-ips-180hz-1ms-hdr10-3473946",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T18:05:22+00:00",
-   "populaire": false
-  },
-  {
-   "id": "07c7222c6951",
-   "titre": "Deck Commander Marvel Super Heroes The Fantastic Four (en Anglais)",
-   "prix": 38.43,
-   "marchand": "Playin",
-   "image": "https://static-pepper.dealabs.com/threads/raw/vDZVo/3473945_1/re/150x150/qt/55/3473945_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/deck-commander-marvel-super-heroes-the-fantastic-four-magic-en-3473945",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T18:05:15+00:00",
-   "populaire": false
-  },
-  {
-   "id": "e7ff36fb0911",
-   "titre": "Destiny 2 Expansions Bundle 2026 - 9 extensions/packs PC dématérialisés Steam (dont Renegades, The Edge of Fate, The Final Shape)",
-   "prix": 15.52,
-   "marchand": "Humble Bundle",
-   "image": "https://static-pepper.dealabs.com/threads/raw/G5PH4/3473940_1/re/150x150/qt/55/3473940_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/destiny-2-expansions-bundle-2026-9-extensionspacks-pc-dematerialises-steam-dont-renegades-the-edge-of-fate-the-final-shape-3473940",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T18:01:33+00:00",
-   "populaire": false
-  },
-  {
-   "id": "f9e136a23b5b",
-   "titre": "Blu ray 4K UHD : Boulevard du crépuscule",
-   "prix": 11.97,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/BT5si/3473939_1/re/150x150/qt/55/3473939_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/blu-ray-4k-blu-ray-boulevard-du-crepuscule-3473939",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T18:01:19+00:00",
-   "populaire": false
-  },
-  {
-   "id": "4bd4244bc14a",
-   "titre": "Radiateur bain d’huile Dreo OH310S - Wifi",
-   "prix": 114.8,
-   "marchand": null,
-   "image": "https://static-pepper.dealabs.com/threads/raw/qfw5e/3473938_1/re/150x150/qt/55/3473938_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/radiateur-bain-dhuile-dreo-oh310s-wifi-3473938",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T17:59:55+00:00",
-   "populaire": false
-  },
-  {
-   "id": "55fcdffbc590",
-   "titre": "Aspirateur Robot Dreame L10s Ultra Gen3 (Frontaliers Belgique)",
-   "prix": 298.5,
-   "marchand": "Electro Dépôt",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Sx2rm/3473936_1/re/150x150/qt/55/3473936_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/aspirateur-robot-dreame-l10s-ultra-gen3-frontalier-belgique-tournai-3473936",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T17:59:43+00:00",
-   "populaire": false
-  },
-  {
-   "id": "c46b98d4c8e2",
-   "titre": "Blu-ray 4k Serpico",
-   "prix": 11.97,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/TV5OX/3473935_1/re/150x150/qt/55/3473935_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/blu-ray-4k-serpico-3473935",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T17:51:05+00:00",
-   "populaire": false
-  },
-  {
-   "id": "dd9f74c7177e",
-   "titre": "Blu-Ray 4K Ultra HD Le Samouraï",
-   "prix": 11.97,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/DfKZd/3473931_1/re/150x150/qt/55/3473931_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/bli-ray-4k-le-samourai-delon-melville-3473931",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T17:48:53+00:00",
-   "populaire": false
-  },
-  {
-   "id": "b679059e8561",
-   "titre": "Baskets fille Geox J Skylin - Taille 29 EU",
-   "prix": 28.0,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/5xNI5/3473930_1/re/150x150/qt/55/3473930_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/geox-j-skylin-girl-basket-fille-3473930",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T17:48:42+00:00",
-   "populaire": false
-  },
-  {
-   "id": "0ce395215007",
-   "titre": "Réfrigérateur multi-portes Haier Hfr7819engc",
-   "prix": 907.0,
-   "marchand": "Abribat",
-   "image": "https://static-pepper.dealabs.com/threads/raw/TbkP8/3473928_1/re/150x150/qt/55/3473928_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/refrigerateur-french-door-haier-3473928",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T17:46:04+00:00",
-   "populaire": false
-  },
-  {
-   "id": "22ea7c92b035",
-   "titre": "Blu-ray : La nuit des clowns",
-   "prix": 7.44,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/jlxRk/3473929_1/re/150x150/qt/55/3473929_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/la-nuit-des-clowns-blu-ray-3473929",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T17:45:42+00:00",
-   "populaire": false
-  },
-  {
-   "id": "42a3f02ff2eb",
-   "titre": "Jean Slim fit Jack & Jones Jjiglenn Jjoriginal SQ 270 Noos - Plusieurs tailles disponibles",
-   "prix": 13.99,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/rhS0A/3473927_1/re/150x150/qt/55/3473927_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/jack-jones-male-slim-fit-jeans-jjiglenn-jjoriginal-sq-270-noos-slim-fit-jeans-3473927",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T17:44:32+00:00",
-   "populaire": false
-  },
-  {
-   "id": "f3e6b3fbab82",
-   "titre": "Selection de T-shirts Columbia: Ex T-shirt Columbia gris - Tailles XS au XL",
-   "prix": 11.99,
-   "marchand": "Veepee",
-   "image": "https://static-pepper.dealabs.com/threads/raw/uZvWS/3473923_1/re/150x150/qt/55/3473923_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/selection-de-t-shirts-columbia-ex-t-shirt-gris-3473923",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T17:38:07+00:00",
-   "populaire": false
-  },
-  {
-   "id": "88e0251b0e7d",
-   "titre": "Montre Casio Collection LA680WEA",
-   "prix": 23.99,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/4tBmH/3473918_1/re/150x150/qt/55/3473918_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/montre-casio-collection-la680wea-3473918",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T17:31:46+00:00",
-   "populaire": false
-  },
-  {
-   "id": "0deab2f2c9cf",
-   "titre": "Cyberpunk 2077 - Dématérialisé (DRM Free - Dématérialisé)",
-   "prix": 17.99,
-   "marchand": "GOG",
-   "image": "https://static-pepper.dealabs.com/threads/raw/DoUAk/3473916_1/re/150x150/qt/55/3473916_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/cyberpunk-2077-dematerialise-drm-free-3473916",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T17:29:19+00:00",
-   "populaire": false
-  },
-  {
-   "id": "4b42ab4039d9",
-   "titre": "Climatiseur réversible Samsung Panarea AR40 12 000 BTU – Wi-Fi intégré, Inverter R32, A++ (Dagimarket)",
-   "prix": 379.9,
-   "marchand": "Dagimarket",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Av6Av/3473912_1/re/150x150/qt/55/3473912_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/climatiseur-reversible-samsung-panarea-ar40-12-000-btu-wi-fi-integre-inverter-r32-a-dagimarket-3473912",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T17:24:19+00:00",
-   "populaire": false
-  },
-  {
-   "id": "c9417a044c85",
-   "titre": "Sélection de jeans Levi's 511 Slim homme en promotion - Ex : Jean Levi's 511 Slim Throttle, Tailles W26 au W40",
-   "prix": 30.9,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/FcK3A/3473911_1/re/150x150/qt/55/3473911_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/selection-de-jeans-levis-511-slim-homme-en-promotion-ex-jean-levis-511-slim-throttle-du-w26-au-w40-3473911",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T17:21:01+00:00",
-   "populaire": false
-  },
-  {
-   "id": "6275b3557966",
-   "titre": "Alimentation PC Gigabyte GP-UD1000GM PG5 V2 - 1000W 80 PLUS Gold, ATX 3.1, PCIe 5.1, Cybenetics Platinum",
-   "prix": 81.99,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/Bs8hN/3473902_1/re/150x150/qt/55/3473902_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/alimentation-pc-gigabyte-gp-ud1000gm-pg5-v2-1000w-80-plus-gold-atx-31-pcie-51-cybenetics-platinum-3473902",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T17:00:26+00:00",
-   "populaire": false
-  },
-  {
-   "id": "703e579e7770",
-   "titre": "Robinet pour salle de bain ROCA",
-   "prix": 60.0,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/0ud25/3473901_1/re/150x150/qt/55/3473901_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/robinet-pour-salle-de-bain-roca-3473901",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T16:59:35+00:00",
-   "populaire": false
-  },
-  {
-   "id": "f3c95b8c935b",
-   "titre": "Lot de 3 rouleaux scotch brun - 48 mm",
-   "prix": 1.69,
-   "marchand": "Leroy Merlin",
-   "image": "https://static-pepper.dealabs.com/threads/raw/tSRr9/3473897_1/re/150x150/qt/55/3473897_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/lot-de-3-rouleaux-scotch-brun-3473897",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T16:52:11+00:00",
-   "populaire": false
-  },
-  {
-   "id": "5886a637aa47",
-   "titre": "Jeu d'embout Bruder Mannesmann",
-   "prix": 3.98,
-   "marchand": "Action",
-   "image": "https://static-pepper.dealabs.com/threads/raw/IHPA8/3473895_1/re/150x150/qt/55/3473895_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/jeu-dembout-bruder-mannesmann-3473895",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T16:49:59+00:00",
-   "populaire": false
-  },
-  {
-   "id": "e393c3bf5a71",
-   "titre": "Montre à Quartz Citizen BI5110-54E",
-   "prix": 76.14,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/D09YX/3473893_1/re/150x150/qt/55/3473893_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/montre-citizen-bi5110-54e-3473893",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T16:47:59+00:00",
-   "populaire": false
-  },
-  {
-   "id": "e2e71a495f88",
-   "titre": "PC portable Asus Zenbook 14 UX3480QA",
-   "prix": 699.99,
-   "marchand": "Fnac",
-   "image": "https://static-pepper.dealabs.com/threads/raw/BOeKT/3473892_1/re/150x150/qt/55/3473892_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/pc-portable-asus-zenbook-14-ux3480qa-3473892",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:46:17+00:00",
-   "populaire": false
-  },
-  {
-   "id": "60bb66605c79",
-   "titre": "TV 77\" LG OLED77C64LA - 4K OLED evo, 120 Hz, Dolby Atmos, processeur α11 AI",
-   "prix": 1794.0,
-   "marchand": "Planète Technologie",
-   "image": "https://static-pepper.dealabs.com/threads/raw/f9ZCH/3473890_1/re/150x150/qt/55/3473890_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/tv-lg-oled77c64la-77-4k-oled-evo-120-hz-dolby-atmos-processeur-a11-ai-3473890",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:45:47+00:00",
-   "populaire": false
-  },
-  {
-   "id": "397d594f4e20",
-   "titre": "Calendrier de l'Avent Sockswear Harry Potter, Chaussettes Calendrier de l'Avent - Taille 39-42",
-   "prix": 19.92,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/RaUQy/3473889_1/re/150x150/qt/55/3473889_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/calendrier-de-lavent-harry-potter-chaussettes-calendrier-de-lavent-taille-39-42-3473889",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T16:45:38+00:00",
-   "populaire": false
-  },
-  {
-   "id": "10eeef9bd8ca",
-   "titre": "Robot aspirateur laveur Dreame L50 Ultra AE - 28 000 Pa, Auto-Nett 100 °C",
-   "prix": 429.0,
-   "marchand": "Dreame",
-   "image": "https://static-pepper.dealabs.com/threads/raw/y6fRq/3473888_1/re/150x150/qt/55/3473888_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/dreame-l50-ultra-ae-robot-aspirateur-laveur-3473888",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T16:43:51+00:00",
-   "populaire": false
-  },
-  {
-   "id": "d4d326fc83f3",
-   "titre": "Boîte à montres Esmara - Trois variétés disponibles",
-   "prix": 5.9,
-   "marchand": "Lidl",
-   "image": "https://static-pepper.dealabs.com/threads/raw/ZAMF8/3473887_1/re/150x150/qt/55/3473887_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/boite-a-montres-esmara-trois-varietes-disponibles-3473887",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T16:42:57+00:00",
-   "populaire": false
-  },
-  {
-   "id": "3dc5ac2cf8e9",
-   "titre": "TV 77\" LG OLED77C6ELB 2026 - TV OLED 4K 195CM EVO",
-   "prix": 1848.0,
-   "marchand": "Color Arena",
-   "image": "https://static-pepper.dealabs.com/threads/raw/pweBU/3473886_1/re/150x150/qt/55/3473886_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/lg-oled77c6elb-2026-tv-oled-4k-195cm-evo-3473886",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:41:34+00:00",
-   "populaire": false
-  },
-  {
-   "id": "1476a0ea28d9",
-   "titre": "Pack Clavier et Souris sans fil Logitech MK250 - Bluetooth (Via 14,99€ sur la carte Auchan)",
-   "prix": 15.0,
-   "marchand": "Auchan",
-   "image": "https://static-pepper.dealabs.com/threads/raw/wnBsk/3473885_1/re/150x150/qt/55/3473885_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/pack-clavier-et-souris-sans-fil-logitech-mk250-bluetooth-via-1499eur-sur-la-carte-auchan-3473885",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:41:04+00:00",
-   "populaire": false
-  },
-  {
-   "id": "218c2972bbd7",
-   "titre": "Montre Casio Standard Women's Watch LTP-V007D-4E Pink (psbwatches.com)",
-   "prix": 28.66,
-   "marchand": null,
-   "image": "https://static-pepper.dealabs.com/threads/raw/C8RrF/3473883_1/re/150x150/qt/55/3473883_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/montre-casio-3473883",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T16:37:26+00:00",
-   "populaire": false
-  },
-  {
-   "id": "e6706a2bd392",
-   "titre": "Coffret Bad Boys Collection 4 Films Blu-ray 4K Ultra HD",
-   "prix": 27.99,
-   "marchand": "Fnac",
-   "image": "https://static-pepper.dealabs.com/threads/raw/rYTuL/3473882_1/re/150x150/qt/55/3473882_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/coffret-blu-ray-4k-ultra-hd-bad-boys-collection-4-films-edition-coffret-sony-pictures-3473882",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T16:36:47+00:00",
-   "populaire": false
-  },
-  {
-   "id": "58c5a8149265",
-   "titre": "Jusqu'à 10€ crédités en BonusBet (non retirables)",
-   "prix": 10.0,
-   "marchand": "Unibet",
-   "image": "https://static-pepper.dealabs.com/threads/raw/sTcfy/3473881_1/re/150x150/qt/55/3473881_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/unibet-10eur-en-bonus-bet-3473881",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T16:34:30+00:00",
-   "populaire": false
-  },
-  {
-   "id": "e458afa953a8",
-   "titre": "Montre Automatique Tristar Arabic Dial NJ33GMSSM02 - verte (psbwatches.com)",
-   "prix": 95.1,
-   "marchand": null,
-   "image": "https://static-pepper.dealabs.com/threads/raw/OLfxV/3473879_1/re/150x150/qt/55/3473879_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/montre-arabic-dial-3473879",
-   "source": "Dealabs",
-   "categorie": "Mode & beauté",
-   "date": "2026-11-28T16:34:25+00:00",
-   "populaire": false
-  },
-  {
-   "id": "32b00525c4d8",
-   "titre": "batterie externe Powerbank Baseus Picogo AM41, Ultra Slim 5000mAh Magsafe Powerbank, PD 20 W",
-   "prix": 27.07,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/hfYSX/3473877_1/re/150x150/qt/55/3473877_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/baseus-picogo-am41-powerbank-ultra-slim-5000mah-magsafe-powerbank-charge-rapide-pd-20-w-3473877",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:34:23+00:00",
-   "populaire": false
-  },
-  {
-   "id": "79751bf589bb",
-   "titre": "Billet de train Eurostar de Paris Gare du Nord vers Londres dès 44€ (Aller/Retour dès 88€) - Plusieurs dates Ex : 16 Décembre 2026",
-   "prix": 44.0,
-   "marchand": "Eurostar",
-   "image": "https://static-pepper.dealabs.com/threads/raw/xNHcB/3473876_1/re/150x150/qt/55/3473876_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/billet-de-train-eurostar-de-paris-gare-du-nord-vers-londres-des-44eur-allerretour-des-88eur-plusieurs-dates-ex-16-decembre-2026-3473876",
-   "source": "Dealabs",
-   "categorie": "Voyages & loisirs",
-   "date": "2026-11-28T16:30:32+00:00",
-   "populaire": false
-  },
-  {
-   "id": "ceca5b2c32a5",
-   "titre": "S.T.A.L.K.E.R. 2: Heart of Chornobyl Day One Edition sur PS5",
-   "prix": 34.61,
-   "marchand": "Amazon.es",
-   "image": "https://static-pepper.dealabs.com/threads/raw/08ce9/3473873_1/re/150x150/qt/55/3473873_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/stalker-2-heart-of-chornobyl-day-one-edition-sur-ps5-3473873",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:29:47+00:00",
-   "populaire": false
-  },
-  {
-   "id": "ef6ce70dfea0",
-   "titre": "Plaid s.Oliver Doublesoft - 150 x 200 cm, en polyester double épaisseur, plusieurs coloris (vendeur tiers)",
-   "prix": 25.2,
-   "marchand": "Amazon.de",
-   "image": "https://static-pepper.dealabs.com/threads/raw/iM611/3473875_1/re/150x150/qt/55/3473875_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/plaid-soliver-doublesoft-150-x-200-cm-en-polyester-double-epaisseur-plusieurs-coloris-3473875",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T16:29:45+00:00",
-   "populaire": false
-  },
-  {
-   "id": "2d173a8e2605",
-   "titre": "Set de protection Lidl - casque anti bruit + masque + lunettes",
-   "prix": 9.99,
-   "marchand": "Lidl",
-   "image": "https://static-pepper.dealabs.com/threads/raw/BVFV7/3473874_1/re/150x150/qt/55/3473874_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/set-de-protection-lidl-casque-anti-bruit-3473874",
-   "source": "Dealabs",
-   "categorie": "Maison & bricolage",
-   "date": "2026-11-28T16:29:10+00:00",
-   "populaire": false
-  },
-  {
-   "id": "b274802ceedf",
-   "titre": "Chargeur secteur Samsung 60W USB-C (Via ODR 20€)",
-   "prix": 9.99,
-   "marchand": "Boulanger",
-   "image": "https://static-pepper.dealabs.com/threads/raw/bPBxm/3473872_1/re/150x150/qt/55/3473872_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/chargeur-secteur-samsung-60w-usb-c-via-odr-20eur-3473872",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:27:13+00:00",
-   "populaire": false
-  },
-  {
-   "id": "3353b0062323",
-   "titre": "Routeur MSI Radix AXE6600 WiFi 6E tri-bande WLAN jusqu'à 6600 Mbps (6/5/2.4GHz)",
-   "prix": 79.99,
-   "marchand": "Amazon",
-   "image": "https://static-pepper.dealabs.com/threads/raw/oWwaT/3473865_1/re/150x150/qt/55/3473865_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/msi-radix-axe6600-wifi-6e-tri-bande-wlan-jusqua-6600-mbps-6524ghz-ai-qos-mu-mimo-beamforming-wpa3-wanlan-25g-4-x-ports-1g-3473865",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:21:31+00:00",
-   "populaire": false
-  },
-  {
-   "id": "56c6fc5efa5c",
-   "titre": "TV 65'' LG OLED65B6ELC - OLED, 4K Ultra HD, Smart TV, Wi-Fi, Marron",
-   "prix": 1149.99,
-   "marchand": "BUT",
-   "image": "https://static-pepper.dealabs.com/threads/raw/FVf2Z/3473866_1/re/150x150/qt/55/3473866_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/lg-televiseur-oled-ai-65-4k-165-cm-oled65b6elcaeu-3473866",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:20:13+00:00",
-   "populaire": false
-  },
-  {
-   "id": "83654380bbe7",
-   "titre": "Smartphone 6,59\" Oppo Find X9 - RAM 12 Go, 512 Go",
-   "prix": 749.9,
-   "marchand": "Oppo",
-   "image": "https://static-pepper.dealabs.com/threads/raw/IgWZj/3473863_1/re/150x150/qt/55/3473863_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/oppo-find-x9-12-go-ram-512-go-ecran-amoled-120-hz-triple-camera-50-mp-3473863",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:16:57+00:00",
-   "populaire": false
-  },
-  {
-   "id": "e0a5416eeb45",
-   "titre": "Patch induction Samsung Trio Usb-C + chargeur secteur (Via ODR 20€, sélection de magasin)",
-   "prix": 18.99,
-   "marchand": "Boulanger",
-   "image": "https://static-pepper.dealabs.com/threads/raw/8kvtI/3473855_1/re/150x150/qt/55/3473855_1.jpg",
-   "lien": "https://www.dealabs.com/bons-plans/patch-induction-samsung-trio-usb-c-chargeur-secteur-via-20eur-odr-selection-de-magasin-3473855",
-   "source": "Dealabs",
-   "categorie": "High-tech",
-   "date": "2026-11-28T16:10:15+00:00",
    "populaire": false
   }
  ]
